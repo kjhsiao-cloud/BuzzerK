@@ -1574,6 +1574,9 @@
                     <button class="btn-category" onclick="setCategory('Physical Science', this)">⚛️ Physical Science</button>
                     <button class="btn-category" onclick="setCategory('General Science', this)">🔬 General Science</button>
                     <button class="btn-category" onclick="setCategory('Energy', this)">⚡ Energy</button>
+                    <button class="btn-category" onclick="setCategory('Biology', this)">🌿 Biology</button>
+                    <button class="btn-category" onclick="setCategory('Physics', this)">🧲 Physics</button>
+                    <button class="btn-category" onclick="setCategory('Chemistry', this)">🧪 Chemistry</button>
                 </div>
 
                 <h3 style="text-align: center; margin: 2rem 0 1rem; font-family: 'Orbitron', sans-serif; color: var(--electric-blue);">
@@ -1784,7 +1787,7 @@
 
         // ── App version + out-of-date detection ─────────────────────────
         // Bump APP_VERSION (YYYY-MM-DD.NN) every time this file changes.
-        const APP_VERSION = '2026-10-26.01';
+        const APP_VERSION = '2026-11-14.01';
 
         let latestDeployedVersion = null;   // version of the page currently on the server
         let gameVersionMessage = null;      // set when this page and the host's page differ
@@ -3066,7 +3069,8 @@
                 // Subject label cell
                 const subjectIcons = {
                     'Math': '📐', 'Life Science': '🧬', 'Earth Science': '🌍',
-                    'Physical Science': '⚛️', 'General Science': '🔬', 'Energy': '⚡'
+                    'Physical Science': '⚛️', 'General Science': '🔬', 'Energy': '⚡',
+                    'Biology': '🌿', 'Physics': '🧲', 'Chemistry': '🧪'
                 };
                 const icon = subjectIcons[subject] || '📚';
                 const qCell = document.createElement('td');
@@ -3257,7 +3261,7 @@
                 const cat = bonusCategories[`BQ${q}`];
                 const subjectIcons = {
                     'Math':'📐','Life Science':'🧬','Earth Science':'🌍',
-                    'Physical Science':'⚛️','General Science':'🔬','Energy':'⚡'
+                    'Physical Science':'⚛️','General Science':'🔬','Energy':'⚡','Biology':'🌿','Physics':'🧲','Chemistry':'🧪'
                 };
                 const icon = cat ? (subjectIcons[cat] || '📚') : '';
                 const isCurrent = q === currentQ;
@@ -3451,7 +3455,7 @@
             'Physical Science': 'Physical Science',
             'General Science': 'General science',
             'Energy': 'Energy',
-            // category names from older games
+            // Biology / Physics / Chemistry sit under the sheet's Life Science / Physical Science topics
             'Biology': 'Life Science',
             'Earth': 'Earth and Space Science',
             'Space': 'Earth and Space Science',
@@ -3754,7 +3758,7 @@
 
             const subjectIcons = {
                 'Math':'📐','Life Science':'🧬','Earth Science':'🌍',
-                'Physical Science':'⚛️','General Science':'🔬','Energy':'⚡'
+                'Physical Science':'⚛️','General Science':'🔬','Energy':'⚡','Biology':'🌿','Physics':'🧲','Chemistry':'🧪'
             };
 
             // ── Sheet 1: scoring sheet in the "template." layout, named by date (MMDDYY) ──
